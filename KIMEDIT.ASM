@@ -62,7 +62,7 @@ CLPLIM  .EQU    $5000        ;last byte + 1
 TXTBEG  .EQU    $5000        ;text area, first byte
 TXTLIM  .EQU    $D000        ;last byte + 1 (end of RAM + 1)
 #ENDIF
-#ENDIF
+
 INSLIN  .EQU    0            ;how Return moves the rows below down
                              ;0: print them again, always works, slow
                              ;1: ESC [1L, all newer terminals
